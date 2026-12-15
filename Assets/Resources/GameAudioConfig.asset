@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e93c34c18737b643a6615670c937daf, type: 3}
+  m_Name: GameAudioConfig
+  m_EditorClassIdentifier: Assembly-CSharp::GameAudioConfig
+  jump: {fileID: 8300000, guid: 7747905de20484cd0a58d77040d81250, type: 3}
+  coin: {fileID: 8300000, guid: 530832e9a98ec4e39968e40358dfbad4, type: 3}
+  shot: {fileID: 8300000, guid: df3cccc672f6a4159a94e60830b423bc, type: 3}
+  gameOver: {fileID: 8300000, guid: b96680bd60be54d85b43378c3570902a, type: 3}
+  levelClear: {fileID: 8300000, guid: 8670e4c9caf724d7aa2d4b66460f5baf, type: 3}
+  stageMusic: {fileID: 8300000, guid: 384618b3da25c8d47908f5103829889e, type: 3}
+  musicVolume: 0.22
+  bossMusic: {fileID: 8300000, guid: 3ae7eedd5444c4a4f8e58e57b27258c4, type: 3}

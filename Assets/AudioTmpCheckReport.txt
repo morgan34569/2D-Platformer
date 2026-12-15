@@ -1,0 +1,10 @@
+All five effect clips configured: True
+No legacy UI Text remains: True
+Four HUD references use TMP: True
+Coin count and score update: True
+Key HUD updates: True
+Successful jump triggers audio: True
+Player fire creates projectile and plays audio: True
+Game over sound works while paused: True
+Clear sound works while paused: True
+Single persistent audio service: True

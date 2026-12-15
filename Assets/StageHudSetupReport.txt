@@ -1,0 +1,1 @@
+Installed stage number and key icon/count on SampleScene, Stage2, BossStage.

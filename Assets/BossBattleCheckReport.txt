@@ -1,0 +1,7 @@
+Half HP immediate slam: True, No range warnings: True, Slam sprite: True
+Spikes: True, Items: True, Breath: True, Cleanup: True
+Fire collision damage: True
+Ice collision damage: True
+Ice slow: True
+Patterns: Walk, Warning, Volley, HighJump, Impact, Rain, Recovery, Charge, Breath, Jump, Dead
+Defeat and pause: True

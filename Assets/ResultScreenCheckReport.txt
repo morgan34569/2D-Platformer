@@ -1,0 +1,15 @@
+Star boundaries 0,1,2,3: True
+One clear sound for duplicate goal contacts: True
+Clear shows two stars and pauses: True
+Clear waits for Next Stage: True
+Score freezes on results: True
+Next loads Stage2 and preserves progress: True
+New stage rating excludes carried score: True
+Stage2 awards three stars: True
+Next loads boss stage: True
+Final clear uses Play Again: True
+Play Again resets all progress: True
+Final life shows Game Over: True
+Game Over waits without automatic reset: True
+Retry returns to initial state: True
+Timer expiry also waits for Retry: True

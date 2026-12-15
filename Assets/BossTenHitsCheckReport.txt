@@ -1,0 +1,3 @@
+First nine mixed attacks survive: True
+Fireball and stomp each remove one hit: True
+Tenth attack defeats boss: True

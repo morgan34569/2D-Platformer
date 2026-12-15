@@ -1,0 +1,3 @@
+SampleScene: score targets 900 / 1800 / 2700, score budget 3600; clear and game-over buttons wired.
+Stage2: score targets 1800 / 3600 / 5400, score budget 7100; clear and game-over buttons wired.
+BossStage: score targets 800 / 1600 / 2400, score budget 3200; clear and game-over buttons wired.

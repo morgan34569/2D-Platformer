@@ -1,0 +1,2 @@
+Entrance layout: True
+Physical entrance trigger loads BossStage: True

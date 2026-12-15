@@ -1,0 +1,28 @@
+Enemy pos=(91.60, 0.09) vel=(1.52, 0.00) bounds=Center: (91.60, 0.09, 0.00), Extents: (0.40, 0.46, 0.00) mask=8 constraints=FreezeRotation enabled=True
+Ray x=91.60207 hits Enemy layer=7 trigger=False normal=(0.00, 1.00) dist=0
+Ray x=91.60207 hits 05 Collapse rest layer=3 trigger=False normal=(0.00, 1.00) dist=0.09499997
+Ray x=91.05207 hits 05 Collapse rest layer=3 trigger=False normal=(0.00, 1.00) dist=0.09499997
+Ray x=92.15208 hits 05 Collapse rest layer=3 trigger=False normal=(0.00, 1.00) dist=0.09499997
+Contact 05 Collapse rest/Enemy (0.00, 1.00)
+Contact 05 Collapse rest/Enemy (0.00, 1.00)
+Enemy pos=(45.31, 0.47) vel=(-1.52, 0.00) bounds=Center: (45.31, 0.47, 0.00), Extents: (0.40, 0.46, 0.00) mask=8 constraints=FreezeRotation enabled=True
+Ray x=45.30849 hits Enemy layer=7 trigger=False normal=(0.00, 1.00) dist=0
+Ray x=45.30849 hits Seesaw - Lower canyon B layer=3 trigger=False normal=(0.00, 1.00) dist=0.09499992
+Ray x=44.75849 hits Seesaw - Lower canyon B layer=3 trigger=False normal=(0.00, 1.00) dist=0.09499992
+Ray x=45.8585 hits Seesaw - Lower canyon B layer=3 trigger=False normal=(0.00, 1.00) dist=0.09499992
+Contact Seesaw - Lower canyon B/Enemy (0.00, 1.00)
+Contact Seesaw - Lower canyon B/Enemy (0.00, 1.00)
+Enemy pos=(8.70, 0.24) vel=(-1.52, 0.00) bounds=Center: (8.70, 0.24, 0.00), Extents: (0.40, 0.46, 0.00) mask=8 constraints=FreezeRotation enabled=True
+Ray x=8.699905 hits Enemy layer=7 trigger=False normal=(0.00, 1.00) dist=0
+Ray x=8.699905 hits 01 Desert departure layer=3 trigger=False normal=(0.00, 1.00) dist=0.09692784
+Ray x=8.149906 hits 01 Desert departure layer=3 trigger=False normal=(0.00, 1.00) dist=0.09692784
+Ray x=9.249905 hits 01 Desert departure layer=3 trigger=False normal=(0.00, 1.00) dist=0.09692784
+Contact 01 Desert departure/Enemy (0.00, 1.00)
+Contact 01 Desert departure/Enemy (0.00, 1.00)
+Enemy pos=(176.46, 4.74) vel=(1.52, 0.00) bounds=Center: (176.46, 4.74, 0.00), Extents: (0.40, 0.46, 0.00) mask=8 constraints=FreezeRotation enabled=True
+Ray x=176.4617 hits Enemy layer=7 trigger=False normal=(0.00, 1.00) dist=0
+Ray x=176.4617 hits 08 Desert gate layer=3 trigger=False normal=(0.00, 1.00) dist=0.09579897
+Ray x=175.9118 hits 08 Desert gate layer=3 trigger=False normal=(0.00, 1.00) dist=0.09579897
+Ray x=177.0117 hits 08 Desert gate layer=3 trigger=False normal=(0.00, 1.00) dist=0.09579897
+Contact 08 Desert gate/Enemy (0.00, 1.00)
+Contact 08 Desert gate/Enemy (0.00, 1.00)

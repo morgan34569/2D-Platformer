@@ -1,0 +1,4 @@
+Start x=90.08; observed 88.41..92.03; moves both ways=True; stays in range=True
+Start x=8.03; observed 5.50..9.13; moves both ways=True; stays in range=True
+Start x=44.03; observed 42.57..45.43; moves both ways=True; stays in range=True
+Start x=174.94; observed 172.48..177.41; moves both ways=True; stays in range=True

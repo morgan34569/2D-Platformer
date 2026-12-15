@@ -1,0 +1,5 @@
+Insufficient keys portal red: True
+Locked entry blocked: True
+Partial collection still red: True
+All keys restore normal: True
+Background unchanged: True

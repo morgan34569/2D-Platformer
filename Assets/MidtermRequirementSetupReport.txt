@@ -1,0 +1,1 @@
+Timers 180s in all 3 scenes. Coin count HUD installed. Boss max health 10. Stage2 ghosts replaced by bees: 3. Yellow fire flower material applied. Checkpoint activation animation uses runtime script.

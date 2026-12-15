@@ -1,0 +1,8 @@
+SampleScene: converted 0, legacy UI Text remaining 0
+Stage2: converted 0, legacy UI Text remaining 0
+BossStage: converted 0, legacy UI Text remaining 0
+Jump: jump (0.38s)
+Coin: coin (0.92s)
+Shot: boss7_shot (0.97s)
+GameOver: gameover 1 (4.26s)
+LevelClear: levelclear (7.71s)

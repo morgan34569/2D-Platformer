@@ -1,0 +1,5 @@
+Complex layout: True
+Gate locked without keys: True
+One key insufficient: True
+Final checkpoint respawn: True
+Three keys unlock BossStage: True

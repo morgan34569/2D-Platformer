@@ -1,0 +1,5 @@
+Normal riding survives: True
+Upwards ceiling crush: True
+Downwards floor crush: True
+Exactly two lives deducted: True
+Checkpoint return: True

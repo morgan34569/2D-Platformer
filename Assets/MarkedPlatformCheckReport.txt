@@ -1,0 +1,8 @@
+Vertical movement: True
+Seesaws: 14
+Disappearing: 5
+Right tilt: True
+Left tilt: True
+Side contact does not disappear: True
+Top landing disappears: True
+Death restores platforms: True

@@ -1,0 +1,2 @@
+Seesaw sprite Objects_5: 13
+Disappearing sprite RuinsMoving: 3

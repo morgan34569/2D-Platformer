@@ -1,0 +1,3 @@
+Boss waits at entrance: True
+Same-scene encounter: True
+Checkpoint and boss reset: True

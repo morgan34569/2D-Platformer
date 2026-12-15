@@ -1,0 +1,1 @@
+Built-in image_gen prompt: Wide 16:9 cartoon 2D platformer desert ruins background. Golden dunes, distant pyramids and sandstone arches, tiny oasis and palms, pale turquoise sky, warm sunlight. Calm background only, no platforms, enemies, items or UI.

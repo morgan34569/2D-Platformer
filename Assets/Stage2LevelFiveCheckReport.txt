@@ -1,0 +1,4 @@
+Layout: True
+Gate locked without key: True
+Checkpoint respawn: True
+Key unlock and BossStage transition: True

@@ -1,0 +1,3 @@
+Boss runtime health label uses TMP: True
+Boss scene has no legacy UI Text: True
+Restart button retains its click event: True

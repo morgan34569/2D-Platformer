@@ -1,0 +1,6 @@
+Mushroom death resets to small: True
+Fire flower death resets to small/no aura/no shooting: True
+Ice flower death resets to small/no aura/no shooting: True
+Exactly three lives spent: True
+Respawn events see small player: True
+Checkpoint preserved: True

@@ -1,0 +1,2 @@
+Physical stomp damage: True (24 -> 20)
+Respawn resets boss: True

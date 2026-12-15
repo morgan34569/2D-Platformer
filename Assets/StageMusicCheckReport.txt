@@ -1,0 +1,6 @@
+Stage1 music loops at reduced 2D volume: True
+Clear stops music and preserves effect cue: True
+Stage2 music plays with one persistent music source: True
+Game Over stops music: True
+Retry restarts Stage1 music: True
+Boss stage does not play exploration music: True

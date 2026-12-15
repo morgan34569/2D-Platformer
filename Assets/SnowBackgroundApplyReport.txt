@@ -1,0 +1,1 @@
+SampleScene: SnowIceCliffsBackground.png applied; CameraFollow background linked; full-screen aspect-preserving coverage enabled.

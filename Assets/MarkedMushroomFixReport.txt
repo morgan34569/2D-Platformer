@@ -1,0 +1,1 @@
+Only Enemy at (90.05, 0.19, 0.00): patrol +/-2, ignores vertical platforms. Other patrols unchanged.

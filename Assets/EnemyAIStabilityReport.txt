@@ -1,0 +1,8 @@
+Airborne mushroom stable: True
+Patrol moves and turns without jitter: True
+Patrol stays on platform: True
+Narrow platform stable: True
+Wall turns patrol: True
+Ghost leash stable: True
+Ghost returns home: True
+Ghost still alive: True

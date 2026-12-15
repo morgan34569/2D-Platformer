@@ -1,0 +1,8 @@
+Stage2 ghosts replaced: True
+Bee dives from X-range: True
+Bee returns to patrol home: True
+180-second timer: True
+Coin pickup updates count HUD: True
+Bonus score does not add coins: True
+Checkpoint animation visible: True
+Checkpoint stores respawn position: True
